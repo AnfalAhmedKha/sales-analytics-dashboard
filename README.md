@@ -5,6 +5,7 @@ An interactive Sales Analytics Dashboard developed using Microsoft Excel, HTML, 
 ## 🚀 Project Overview
 
 This project includes two dashboard solutions:
+<img width="1292" height="710" alt="image" src="https://github.com/user-attachments/assets/db52c5dc-ae01-4e19-bf10-07bb0bc2c9a4" />
 
 **1. Excel Sales Dashboard**
 - Dynamic sales performance dashboard.
@@ -13,6 +14,7 @@ This project includes two dashboard solutions:
 - Sales targets monitoring.
 - Filters for month, region, category, and salesperson.
 - Sales data management and data entry.
+<img width="1407" height="757" alt="image" src="https://github.com/user-attachments/assets/9299440c-f7dc-46d5-a47f-42e867fd0890" />
 
 **2. Interactive Web Dashboard**
 - Modern, responsive dashboard interface.
