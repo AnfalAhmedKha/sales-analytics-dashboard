@@ -5,7 +5,7 @@ An interactive Sales Analytics Dashboard developed using Microsoft Excel, HTML, 
 ## 🚀 Project Overview
 
 This project includes two dashboard solutions:
-
+Screenshot 2026-12-31 125929.png
 **1. Excel Sales Dashboard**
 - Dynamic sales performance dashboard.
 - KPI calculations and reporting.
